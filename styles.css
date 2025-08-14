@@ -1,0 +1,162 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin: 47px 0px 246px 121px;
+}
+
+.link-header {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: normal;
+    color: #17233D;
+    cursor: pointer;
+    margin-right: 42px;
+
+}
+
+.button-orçamento {
+    background: #0bb7e6;
+    border-radius: 6px;
+    width: 124px;
+    height: 51px;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: normal;
+    color: #ffffff;
+}
+
+.link-saiba-mais {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: normal;
+    letter-spacing: 1px;
+    color: #0bb7e6;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+
+}
+
+.logo-image {
+    width: 595.178px;
+    height: 650px;
+    margin-left: 121px;
+    display: inline-block;
+
+}
+
+section {
+    display: inline-block;
+    margin-left: 85px;
+    width: 493px;
+}
+
+h1 {
+    font-weight: 700;
+    line-height: 82px;
+    font-size: 62px;
+    letter-spacing: 0.596px;
+    color: #010207;
+}
+
+p {
+
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    margin-top: 47px;
+    margin-bottom: 55px;
+
+}
+
+img {
+    margin: 246px 0 0 121px;
+}
+
+@media screen and (max-width: 900px) {
+
+    .link-header {
+        display: none;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    main section {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* reorganiza ordem no mobile */
+    h1 {
+        order: 1;
+        font-size: 30px;
+        line-height: 30px;
+        max-width: 278;
+        margin-top: 124px;
+        font-weight: 700px;
+        ;
+    }
+
+    p {
+        order: 2;       /* troca de posição idependente do html */
+        max-width: 304px;
+        font-size: 18px;
+        font-weight: 400px;
+        line-height: 33px;
+        letter-spacing: 0.5px;
+        margin-top: 29px;
+
+
+    }
+
+    .link-saiba-mais {
+        order: 3;
+        margin-top: 26px;
+        display: block
+    }
+
+    .button-orçamento {
+        top: 17px;
+        right: 15px;
+        position: absolute;
+        display: inline-block;
+    }
+
+    header {
+        position: relative;
+        height: 0;                 /* Garante que não empurre o conteudo */
+        margin: 0;                 /* remove margem herdadas */
+        padding: 0;                /* remove paddings herdados*/
+        
+
+    }
+
+    .logo-image {
+        order: 4;
+        display: block;
+        margin: 59px auto 0 auto;
+        width: 90%;
+        max-width: 500px;
+        height: auto;
+    }
+
+
+
+}
